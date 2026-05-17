@@ -1,0 +1,520 @@
+2026-05-12 15:07:03.941 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-02-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-02-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+/home/dgu/miniconda3/envs/botsort/lib/python3.8/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+2026-05-12 15:07:05.340 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:07:05.342 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:07:05.750 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:07:05.750 | INFO     | __main__:main:252 - 	Fusing model...
+/home/dgu/miniconda3/envs/botsort/lib/python3.8/site-packages/torch/nn/modules/module.py:844: UserWarning: The .grad attribute of a Tensor that is not a leaf Tensor is being accessed. Its .grad attribute won't be populated during autograd.backward(). If you indeed want the .grad field to be populated for a non-leaf Tensor, use .retain_grad() on the non-leaf Tensor. If you access the non-leaf Tensor by mistake, make sure you access the leaf Tensor instead. See github.com/pytorch/pytorch/pull/30531 for more informations. (Triggered internally at aten/src/ATen/core/TensorBody.h:489.)
+  if param.grad is not None:
+2026-05-12 15:07:08.729 | INFO     | __main__:image_track:206 - Processing frame 20/299 (22.18 fps)
+2026-05-12 15:07:10.956 | INFO     | __main__:image_track:206 - Processing frame 40/299 (25.55 fps)
+2026-05-12 15:07:13.229 | INFO     | __main__:image_track:206 - Processing frame 60/299 (26.99 fps)
+2026-05-12 15:07:15.504 | INFO     | __main__:image_track:206 - Processing frame 80/299 (27.83 fps)
+2026-05-12 15:07:17.771 | INFO     | __main__:image_track:206 - Processing frame 100/299 (28.34 fps)
+2026-05-12 15:07:20.036 | INFO     | __main__:image_track:206 - Processing frame 120/299 (28.73 fps)
+2026-05-12 15:07:22.296 | INFO     | __main__:image_track:206 - Processing frame 140/299 (29.00 fps)
+2026-05-12 15:07:24.559 | INFO     | __main__:image_track:206 - Processing frame 160/299 (29.21 fps)
+2026-05-12 15:07:26.826 | INFO     | __main__:image_track:206 - Processing frame 180/299 (29.35 fps)
+2026-05-12 15:07:29.102 | INFO     | __main__:image_track:206 - Processing frame 200/299 (29.43 fps)
+2026-05-12 15:07:31.384 | INFO     | __main__:image_track:206 - Processing frame 220/299 (29.50 fps)
+2026-05-12 15:07:33.663 | INFO     | __main__:image_track:206 - Processing frame 240/299 (29.56 fps)
+2026-05-12 15:07:35.931 | INFO     | __main__:image_track:206 - Processing frame 260/299 (29.62 fps)
+2026-05-12 15:07:38.207 | INFO     | __main__:image_track:206 - Processing frame 280/299 (29.68 fps)
+2026-05-12 15:07:40.362 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-02-FRCNN.txt
+2026-05-12 15:07:40.365 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-04-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-04-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:07:40.944 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:07:40.945 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:07:41.225 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:07:41.225 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:07:43.910 | INFO     | __main__:image_track:206 - Processing frame 20/524 (29.72 fps)
+2026-05-12 15:07:46.049 | INFO     | __main__:image_track:206 - Processing frame 40/524 (29.70 fps)
+2026-05-12 15:07:48.193 | INFO     | __main__:image_track:206 - Processing frame 60/524 (29.69 fps)
+2026-05-12 15:07:50.327 | INFO     | __main__:image_track:206 - Processing frame 80/524 (29.69 fps)
+2026-05-12 15:07:52.467 | INFO     | __main__:image_track:206 - Processing frame 100/524 (29.68 fps)
+2026-05-12 15:07:54.604 | INFO     | __main__:image_track:206 - Processing frame 120/524 (29.67 fps)
+2026-05-12 15:07:56.735 | INFO     | __main__:image_track:206 - Processing frame 140/524 (29.66 fps)
+2026-05-12 15:07:58.867 | INFO     | __main__:image_track:206 - Processing frame 160/524 (29.66 fps)
+2026-05-12 15:08:00.998 | INFO     | __main__:image_track:206 - Processing frame 180/524 (29.65 fps)
+2026-05-12 15:08:03.128 | INFO     | __main__:image_track:206 - Processing frame 200/524 (29.65 fps)
+2026-05-12 15:08:05.252 | INFO     | __main__:image_track:206 - Processing frame 220/524 (29.65 fps)
+2026-05-12 15:08:07.380 | INFO     | __main__:image_track:206 - Processing frame 240/524 (29.66 fps)
+2026-05-12 15:08:09.520 | INFO     | __main__:image_track:206 - Processing frame 260/524 (29.65 fps)
+2026-05-12 15:08:11.649 | INFO     | __main__:image_track:206 - Processing frame 280/524 (29.65 fps)
+2026-05-12 15:08:13.791 | INFO     | __main__:image_track:206 - Processing frame 300/524 (29.65 fps)
+2026-05-12 15:08:15.926 | INFO     | __main__:image_track:206 - Processing frame 320/524 (29.64 fps)
+2026-05-12 15:08:18.073 | INFO     | __main__:image_track:206 - Processing frame 340/524 (29.63 fps)
+2026-05-12 15:08:20.225 | INFO     | __main__:image_track:206 - Processing frame 360/524 (29.61 fps)
+2026-05-12 15:08:22.378 | INFO     | __main__:image_track:206 - Processing frame 380/524 (29.59 fps)
+2026-05-12 15:08:24.539 | INFO     | __main__:image_track:206 - Processing frame 400/524 (29.58 fps)
+2026-05-12 15:08:26.695 | INFO     | __main__:image_track:206 - Processing frame 420/524 (29.56 fps)
+2026-05-12 15:08:28.852 | INFO     | __main__:image_track:206 - Processing frame 440/524 (29.55 fps)
+2026-05-12 15:08:31.004 | INFO     | __main__:image_track:206 - Processing frame 460/524 (29.53 fps)
+2026-05-12 15:08:33.167 | INFO     | __main__:image_track:206 - Processing frame 480/524 (29.52 fps)
+2026-05-12 15:08:35.328 | INFO     | __main__:image_track:206 - Processing frame 500/524 (29.50 fps)
+2026-05-12 15:08:37.505 | INFO     | __main__:image_track:206 - Processing frame 520/524 (29.48 fps)
+2026-05-12 15:08:37.943 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-04-FRCNN.txt
+2026-05-12 15:08:37.946 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-05-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-05-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=14, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:08:38.651 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:08:38.653 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:08:38.911 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:08:38.911 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:08:41.113 | INFO     | __main__:image_track:206 - Processing frame 20/418 (29.56 fps)
+2026-05-12 15:08:42.800 | INFO     | __main__:image_track:206 - Processing frame 40/418 (29.67 fps)
+2026-05-12 15:08:44.492 | INFO     | __main__:image_track:206 - Processing frame 60/418 (29.78 fps)
+2026-05-12 15:08:46.176 | INFO     | __main__:image_track:206 - Processing frame 80/418 (29.88 fps)
+2026-05-12 15:08:47.866 | INFO     | __main__:image_track:206 - Processing frame 100/418 (29.98 fps)
+2026-05-12 15:08:49.621 | INFO     | __main__:image_track:206 - Processing frame 120/418 (30.04 fps)
+2026-05-12 15:08:51.355 | INFO     | __main__:image_track:206 - Processing frame 140/418 (30.10 fps)
+2026-05-12 15:08:53.076 | INFO     | __main__:image_track:206 - Processing frame 160/418 (30.16 fps)
+2026-05-12 15:08:54.802 | INFO     | __main__:image_track:206 - Processing frame 180/418 (30.21 fps)
+2026-05-12 15:08:56.487 | INFO     | __main__:image_track:206 - Processing frame 200/418 (30.29 fps)
+2026-05-12 15:08:58.183 | INFO     | __main__:image_track:206 - Processing frame 220/418 (30.38 fps)
+2026-05-12 15:08:59.916 | INFO     | __main__:image_track:206 - Processing frame 240/418 (30.42 fps)
+2026-05-12 15:09:01.611 | INFO     | __main__:image_track:206 - Processing frame 260/418 (30.49 fps)
+2026-05-12 15:09:03.347 | INFO     | __main__:image_track:206 - Processing frame 280/418 (30.53 fps)
+2026-05-12 15:09:05.067 | INFO     | __main__:image_track:206 - Processing frame 300/418 (30.57 fps)
+2026-05-12 15:09:06.801 | INFO     | __main__:image_track:206 - Processing frame 320/418 (30.60 fps)
+2026-05-12 15:09:08.506 | INFO     | __main__:image_track:206 - Processing frame 340/418 (30.66 fps)
+2026-05-12 15:09:10.214 | INFO     | __main__:image_track:206 - Processing frame 360/418 (30.71 fps)
+2026-05-12 15:09:11.973 | INFO     | __main__:image_track:206 - Processing frame 380/418 (30.73 fps)
+2026-05-12 15:09:13.710 | INFO     | __main__:image_track:206 - Processing frame 400/418 (30.76 fps)
+2026-05-12 15:09:15.278 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-05-FRCNN.txt
+2026-05-12 15:09:15.281 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-09-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-09-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:09:15.855 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:09:15.857 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:09:16.129 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:09:16.129 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:09:18.732 | INFO     | __main__:image_track:206 - Processing frame 20/262 (30.81 fps)
+2026-05-12 15:09:20.823 | INFO     | __main__:image_track:206 - Processing frame 40/262 (30.82 fps)
+2026-05-12 15:09:22.911 | INFO     | __main__:image_track:206 - Processing frame 60/262 (30.84 fps)
+2026-05-12 15:09:25.001 | INFO     | __main__:image_track:206 - Processing frame 80/262 (30.85 fps)
+2026-05-12 15:09:27.086 | INFO     | __main__:image_track:206 - Processing frame 100/262 (30.87 fps)
+2026-05-12 15:09:29.178 | INFO     | __main__:image_track:206 - Processing frame 120/262 (30.89 fps)
+2026-05-12 15:09:31.267 | INFO     | __main__:image_track:206 - Processing frame 140/262 (30.90 fps)
+2026-05-12 15:09:33.353 | INFO     | __main__:image_track:206 - Processing frame 160/262 (30.92 fps)
+2026-05-12 15:09:35.433 | INFO     | __main__:image_track:206 - Processing frame 180/262 (30.93 fps)
+2026-05-12 15:09:37.518 | INFO     | __main__:image_track:206 - Processing frame 200/262 (30.95 fps)
+2026-05-12 15:09:39.608 | INFO     | __main__:image_track:206 - Processing frame 220/262 (30.96 fps)
+2026-05-12 15:09:41.692 | INFO     | __main__:image_track:206 - Processing frame 240/262 (30.98 fps)
+2026-05-12 15:09:43.779 | INFO     | __main__:image_track:206 - Processing frame 260/262 (30.99 fps)
+2026-05-12 15:09:43.990 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-09-FRCNN.txt
+2026-05-12 15:09:43.993 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-10-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-10-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:09:44.694 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:09:44.695 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:09:44.952 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:09:44.952 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:09:47.508 | INFO     | __main__:image_track:206 - Processing frame 20/326 (31.00 fps)
+2026-05-12 15:09:49.582 | INFO     | __main__:image_track:206 - Processing frame 40/326 (31.00 fps)
+2026-05-12 15:09:51.650 | INFO     | __main__:image_track:206 - Processing frame 60/326 (31.00 fps)
+2026-05-12 15:09:53.722 | INFO     | __main__:image_track:206 - Processing frame 80/326 (31.01 fps)
+2026-05-12 15:09:55.788 | INFO     | __main__:image_track:206 - Processing frame 100/326 (31.02 fps)
+2026-05-12 15:09:57.857 | INFO     | __main__:image_track:206 - Processing frame 120/326 (31.02 fps)
+2026-05-12 15:09:59.926 | INFO     | __main__:image_track:206 - Processing frame 140/326 (31.03 fps)
+2026-05-12 15:10:02.001 | INFO     | __main__:image_track:206 - Processing frame 160/326 (31.03 fps)
+2026-05-12 15:10:04.081 | INFO     | __main__:image_track:206 - Processing frame 180/326 (31.04 fps)
+2026-05-12 15:10:06.151 | INFO     | __main__:image_track:206 - Processing frame 200/326 (31.04 fps)
+2026-05-12 15:10:08.227 | INFO     | __main__:image_track:206 - Processing frame 220/326 (31.05 fps)
+2026-05-12 15:10:10.296 | INFO     | __main__:image_track:206 - Processing frame 240/326 (31.05 fps)
+2026-05-12 15:10:12.369 | INFO     | __main__:image_track:206 - Processing frame 260/326 (31.05 fps)
+2026-05-12 15:10:14.448 | INFO     | __main__:image_track:206 - Processing frame 280/326 (31.06 fps)
+2026-05-12 15:10:16.518 | INFO     | __main__:image_track:206 - Processing frame 300/326 (31.06 fps)
+2026-05-12 15:10:18.587 | INFO     | __main__:image_track:206 - Processing frame 320/326 (31.06 fps)
+2026-05-12 15:10:19.208 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-10-FRCNN.txt
+2026-05-12 15:10:19.211 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-11-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-11-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:10:19.789 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:10:19.791 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:10:20.043 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:10:20.043 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:10:22.601 | INFO     | __main__:image_track:206 - Processing frame 20/449 (31.08 fps)
+2026-05-12 15:10:24.672 | INFO     | __main__:image_track:206 - Processing frame 40/449 (31.09 fps)
+2026-05-12 15:10:26.751 | INFO     | __main__:image_track:206 - Processing frame 60/449 (31.10 fps)
+2026-05-12 15:10:28.831 | INFO     | __main__:image_track:206 - Processing frame 80/449 (31.11 fps)
+2026-05-12 15:10:30.912 | INFO     | __main__:image_track:206 - Processing frame 100/449 (31.12 fps)
+2026-05-12 15:10:32.995 | INFO     | __main__:image_track:206 - Processing frame 120/449 (31.13 fps)
+2026-05-12 15:10:35.072 | INFO     | __main__:image_track:206 - Processing frame 140/449 (31.14 fps)
+2026-05-12 15:10:37.147 | INFO     | __main__:image_track:206 - Processing frame 160/449 (31.14 fps)
+2026-05-12 15:10:39.227 | INFO     | __main__:image_track:206 - Processing frame 180/449 (31.15 fps)
+2026-05-12 15:10:41.306 | INFO     | __main__:image_track:206 - Processing frame 200/449 (31.16 fps)
+2026-05-12 15:10:43.396 | INFO     | __main__:image_track:206 - Processing frame 220/449 (31.17 fps)
+2026-05-12 15:10:45.480 | INFO     | __main__:image_track:206 - Processing frame 240/449 (31.17 fps)
+2026-05-12 15:10:47.556 | INFO     | __main__:image_track:206 - Processing frame 260/449 (31.18 fps)
+2026-05-12 15:10:49.633 | INFO     | __main__:image_track:206 - Processing frame 280/449 (31.19 fps)
+2026-05-12 15:10:51.708 | INFO     | __main__:image_track:206 - Processing frame 300/449 (31.19 fps)
+2026-05-12 15:10:53.792 | INFO     | __main__:image_track:206 - Processing frame 320/449 (31.20 fps)
+2026-05-12 15:10:55.876 | INFO     | __main__:image_track:206 - Processing frame 340/449 (31.20 fps)
+2026-05-12 15:10:57.964 | INFO     | __main__:image_track:206 - Processing frame 360/449 (31.21 fps)
+2026-05-12 15:11:00.045 | INFO     | __main__:image_track:206 - Processing frame 380/449 (31.21 fps)
+2026-05-12 15:11:02.120 | INFO     | __main__:image_track:206 - Processing frame 400/449 (31.22 fps)
+2026-05-12 15:11:04.199 | INFO     | __main__:image_track:206 - Processing frame 420/449 (31.22 fps)
+2026-05-12 15:11:06.272 | INFO     | __main__:image_track:206 - Processing frame 440/449 (31.23 fps)
+2026-05-12 15:11:07.210 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-11-FRCNN.txt
+2026-05-12 15:11:07.212 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-13-FRCNN', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-13-FRCNN/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=25, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:11:07.909 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:11:07.911 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:11:08.167 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:11:08.167 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:11:10.760 | INFO     | __main__:image_track:206 - Processing frame 20/374 (31.23 fps)
+2026-05-12 15:11:12.871 | INFO     | __main__:image_track:206 - Processing frame 40/374 (31.23 fps)
+2026-05-12 15:11:14.981 | INFO     | __main__:image_track:206 - Processing frame 60/374 (31.23 fps)
+2026-05-12 15:11:17.075 | INFO     | __main__:image_track:206 - Processing frame 80/374 (31.23 fps)
+2026-05-12 15:11:19.171 | INFO     | __main__:image_track:206 - Processing frame 100/374 (31.24 fps)
+2026-05-12 15:11:21.240 | INFO     | __main__:image_track:206 - Processing frame 120/374 (31.25 fps)
+2026-05-12 15:11:23.325 | INFO     | __main__:image_track:206 - Processing frame 140/374 (31.26 fps)
+2026-05-12 15:11:25.424 | INFO     | __main__:image_track:206 - Processing frame 160/374 (31.27 fps)
+2026-05-12 15:11:27.520 | INFO     | __main__:image_track:206 - Processing frame 180/374 (31.27 fps)
+2026-05-12 15:11:29.619 | INFO     | __main__:image_track:206 - Processing frame 200/374 (31.28 fps)
+2026-05-12 15:11:31.716 | INFO     | __main__:image_track:206 - Processing frame 220/374 (31.29 fps)
+2026-05-12 15:11:33.813 | INFO     | __main__:image_track:206 - Processing frame 240/374 (31.30 fps)
+2026-05-12 15:11:35.901 | INFO     | __main__:image_track:206 - Processing frame 260/374 (31.31 fps)
+2026-05-12 15:11:37.987 | INFO     | __main__:image_track:206 - Processing frame 280/374 (31.32 fps)
+2026-05-12 15:11:40.069 | INFO     | __main__:image_track:206 - Processing frame 300/374 (31.33 fps)
+2026-05-12 15:11:42.156 | INFO     | __main__:image_track:206 - Processing frame 320/374 (31.33 fps)
+2026-05-12 15:11:44.254 | INFO     | __main__:image_track:206 - Processing frame 340/374 (31.34 fps)
+2026-05-12 15:11:46.355 | INFO     | __main__:image_track:206 - Processing frame 360/374 (31.35 fps)
+2026-05-12 15:11:47.844 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-13-FRCNN.txt
+2026-05-12 15:11:47.849 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-02-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-02-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:11:48.444 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:11:48.445 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:11:48.702 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:11:48.702 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:11:51.321 | INFO     | __main__:image_track:206 - Processing frame 20/299 (31.35 fps)
+2026-05-12 15:11:53.436 | INFO     | __main__:image_track:206 - Processing frame 40/299 (31.34 fps)
+2026-05-12 15:11:55.548 | INFO     | __main__:image_track:206 - Processing frame 60/299 (31.33 fps)
+2026-05-12 15:11:57.654 | INFO     | __main__:image_track:206 - Processing frame 80/299 (31.32 fps)
+2026-05-12 15:11:59.760 | INFO     | __main__:image_track:206 - Processing frame 100/299 (31.32 fps)
+2026-05-12 15:12:01.857 | INFO     | __main__:image_track:206 - Processing frame 120/299 (31.32 fps)
+2026-05-12 15:12:03.962 | INFO     | __main__:image_track:206 - Processing frame 140/299 (31.31 fps)
+2026-05-12 15:12:06.061 | INFO     | __main__:image_track:206 - Processing frame 160/299 (31.31 fps)
+2026-05-12 15:12:08.173 | INFO     | __main__:image_track:206 - Processing frame 180/299 (31.30 fps)
+2026-05-12 15:12:10.291 | INFO     | __main__:image_track:206 - Processing frame 200/299 (31.29 fps)
+2026-05-12 15:12:12.413 | INFO     | __main__:image_track:206 - Processing frame 220/299 (31.28 fps)
+2026-05-12 15:12:14.548 | INFO     | __main__:image_track:206 - Processing frame 240/299 (31.28 fps)
+2026-05-12 15:12:16.668 | INFO     | __main__:image_track:206 - Processing frame 260/299 (31.27 fps)
+2026-05-12 15:12:18.790 | INFO     | __main__:image_track:206 - Processing frame 280/299 (31.26 fps)
+2026-05-12 15:12:20.799 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-02-DPM.txt
+2026-05-12 15:12:20.802 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-04-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-04-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:12:21.485 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:12:21.487 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:12:21.738 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:12:21.738 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:12:24.378 | INFO     | __main__:image_track:206 - Processing frame 20/524 (31.25 fps)
+2026-05-12 15:12:26.529 | INFO     | __main__:image_track:206 - Processing frame 40/524 (31.23 fps)
+2026-05-12 15:12:28.681 | INFO     | __main__:image_track:206 - Processing frame 60/524 (31.22 fps)
+2026-05-12 15:12:30.826 | INFO     | __main__:image_track:206 - Processing frame 80/524 (31.21 fps)
+2026-05-12 15:12:32.973 | INFO     | __main__:image_track:206 - Processing frame 100/524 (31.20 fps)
+2026-05-12 15:12:35.120 | INFO     | __main__:image_track:206 - Processing frame 120/524 (31.19 fps)
+2026-05-12 15:12:37.264 | INFO     | __main__:image_track:206 - Processing frame 140/524 (31.17 fps)
+2026-05-12 15:12:39.409 | INFO     | __main__:image_track:206 - Processing frame 160/524 (31.16 fps)
+2026-05-12 15:12:41.550 | INFO     | __main__:image_track:206 - Processing frame 180/524 (31.15 fps)
+2026-05-12 15:12:43.701 | INFO     | __main__:image_track:206 - Processing frame 200/524 (31.14 fps)
+2026-05-12 15:12:45.840 | INFO     | __main__:image_track:206 - Processing frame 220/524 (31.13 fps)
+2026-05-12 15:12:47.986 | INFO     | __main__:image_track:206 - Processing frame 240/524 (31.12 fps)
+2026-05-12 15:12:50.131 | INFO     | __main__:image_track:206 - Processing frame 260/524 (31.11 fps)
+2026-05-12 15:12:52.272 | INFO     | __main__:image_track:206 - Processing frame 280/524 (31.10 fps)
+2026-05-12 15:12:54.427 | INFO     | __main__:image_track:206 - Processing frame 300/524 (31.09 fps)
+2026-05-12 15:12:56.581 | INFO     | __main__:image_track:206 - Processing frame 320/524 (31.08 fps)
+2026-05-12 15:12:58.740 | INFO     | __main__:image_track:206 - Processing frame 340/524 (31.07 fps)
+2026-05-12 15:13:00.903 | INFO     | __main__:image_track:206 - Processing frame 360/524 (31.06 fps)
+2026-05-12 15:13:03.068 | INFO     | __main__:image_track:206 - Processing frame 380/524 (31.04 fps)
+2026-05-12 15:13:05.233 | INFO     | __main__:image_track:206 - Processing frame 400/524 (31.03 fps)
+2026-05-12 15:13:07.398 | INFO     | __main__:image_track:206 - Processing frame 420/524 (31.02 fps)
+2026-05-12 15:13:09.570 | INFO     | __main__:image_track:206 - Processing frame 440/524 (31.01 fps)
+2026-05-12 15:13:11.732 | INFO     | __main__:image_track:206 - Processing frame 460/524 (30.99 fps)
+2026-05-12 15:13:13.904 | INFO     | __main__:image_track:206 - Processing frame 480/524 (30.98 fps)
+2026-05-12 15:13:16.073 | INFO     | __main__:image_track:206 - Processing frame 500/524 (30.97 fps)
+2026-05-12 15:13:18.250 | INFO     | __main__:image_track:206 - Processing frame 520/524 (30.95 fps)
+2026-05-12 15:13:18.690 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-04-DPM.txt
+2026-05-12 15:13:18.694 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-05-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-05-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:13:19.266 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:13:19.268 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:13:19.522 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:13:19.522 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:13:21.741 | INFO     | __main__:image_track:206 - Processing frame 20/418 (30.96 fps)
+2026-05-12 15:13:23.451 | INFO     | __main__:image_track:206 - Processing frame 40/418 (30.98 fps)
+2026-05-12 15:13:25.171 | INFO     | __main__:image_track:206 - Processing frame 60/418 (31.00 fps)
+2026-05-12 15:13:26.859 | INFO     | __main__:image_track:206 - Processing frame 80/418 (31.02 fps)
+2026-05-12 15:13:28.559 | INFO     | __main__:image_track:206 - Processing frame 100/418 (31.04 fps)
+2026-05-12 15:13:30.290 | INFO     | __main__:image_track:206 - Processing frame 120/418 (31.05 fps)
+2026-05-12 15:13:32.013 | INFO     | __main__:image_track:206 - Processing frame 140/418 (31.06 fps)
+2026-05-12 15:13:33.748 | INFO     | __main__:image_track:206 - Processing frame 160/418 (31.07 fps)
+2026-05-12 15:13:35.463 | INFO     | __main__:image_track:206 - Processing frame 180/418 (31.08 fps)
+2026-05-12 15:13:37.204 | INFO     | __main__:image_track:206 - Processing frame 200/418 (31.09 fps)
+2026-05-12 15:13:38.930 | INFO     | __main__:image_track:206 - Processing frame 220/418 (31.10 fps)
+2026-05-12 15:13:40.660 | INFO     | __main__:image_track:206 - Processing frame 240/418 (31.11 fps)
+2026-05-12 15:13:42.379 | INFO     | __main__:image_track:206 - Processing frame 260/418 (31.13 fps)
+2026-05-12 15:13:44.134 | INFO     | __main__:image_track:206 - Processing frame 280/418 (31.13 fps)
+2026-05-12 15:13:45.871 | INFO     | __main__:image_track:206 - Processing frame 300/418 (31.14 fps)
+2026-05-12 15:13:47.614 | INFO     | __main__:image_track:206 - Processing frame 320/418 (31.15 fps)
+2026-05-12 15:13:49.354 | INFO     | __main__:image_track:206 - Processing frame 340/418 (31.16 fps)
+2026-05-12 15:13:51.110 | INFO     | __main__:image_track:206 - Processing frame 360/418 (31.16 fps)
+2026-05-12 15:13:52.854 | INFO     | __main__:image_track:206 - Processing frame 380/418 (31.17 fps)
+2026-05-12 15:13:54.602 | INFO     | __main__:image_track:206 - Processing frame 400/418 (31.17 fps)
+2026-05-12 15:13:56.163 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-05-DPM.txt
+2026-05-12 15:13:56.166 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-09-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-09-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:13:56.859 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:13:56.861 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:13:57.112 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:13:57.112 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:13:59.685 | INFO     | __main__:image_track:206 - Processing frame 20/262 (31.19 fps)
+2026-05-12 15:14:01.773 | INFO     | __main__:image_track:206 - Processing frame 40/262 (31.19 fps)
+2026-05-12 15:14:03.869 | INFO     | __main__:image_track:206 - Processing frame 60/262 (31.19 fps)
+2026-05-12 15:14:05.964 | INFO     | __main__:image_track:206 - Processing frame 80/262 (31.20 fps)
+2026-05-12 15:14:08.058 | INFO     | __main__:image_track:206 - Processing frame 100/262 (31.20 fps)
+2026-05-12 15:14:10.160 | INFO     | __main__:image_track:206 - Processing frame 120/262 (31.20 fps)
+2026-05-12 15:14:12.242 | INFO     | __main__:image_track:206 - Processing frame 140/262 (31.21 fps)
+2026-05-12 15:14:14.322 | INFO     | __main__:image_track:206 - Processing frame 160/262 (31.21 fps)
+2026-05-12 15:14:16.407 | INFO     | __main__:image_track:206 - Processing frame 180/262 (31.22 fps)
+2026-05-12 15:14:18.495 | INFO     | __main__:image_track:206 - Processing frame 200/262 (31.22 fps)
+2026-05-12 15:14:20.574 | INFO     | __main__:image_track:206 - Processing frame 220/262 (31.22 fps)
+2026-05-12 15:14:22.656 | INFO     | __main__:image_track:206 - Processing frame 240/262 (31.23 fps)
+2026-05-12 15:14:24.744 | INFO     | __main__:image_track:206 - Processing frame 260/262 (31.23 fps)
+2026-05-12 15:14:24.952 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-09-DPM.txt
+2026-05-12 15:14:24.955 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-10-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-10-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:14:25.640 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:14:25.642 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:14:25.891 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:14:25.891 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:14:28.415 | INFO     | __main__:image_track:206 - Processing frame 20/326 (31.23 fps)
+2026-05-12 15:14:30.445 | INFO     | __main__:image_track:206 - Processing frame 40/326 (31.23 fps)
+2026-05-12 15:14:32.470 | INFO     | __main__:image_track:206 - Processing frame 60/326 (31.23 fps)
+2026-05-12 15:14:34.501 | INFO     | __main__:image_track:206 - Processing frame 80/326 (31.23 fps)
+2026-05-12 15:14:36.530 | INFO     | __main__:image_track:206 - Processing frame 100/326 (31.24 fps)
+2026-05-12 15:14:38.562 | INFO     | __main__:image_track:206 - Processing frame 120/326 (31.24 fps)
+2026-05-12 15:14:40.588 | INFO     | __main__:image_track:206 - Processing frame 140/326 (31.24 fps)
+2026-05-12 15:14:42.618 | INFO     | __main__:image_track:206 - Processing frame 160/326 (31.24 fps)
+2026-05-12 15:14:44.655 | INFO     | __main__:image_track:206 - Processing frame 180/326 (31.24 fps)
+2026-05-12 15:14:46.683 | INFO     | __main__:image_track:206 - Processing frame 200/326 (31.24 fps)
+2026-05-12 15:14:48.725 | INFO     | __main__:image_track:206 - Processing frame 220/326 (31.24 fps)
+2026-05-12 15:14:50.753 | INFO     | __main__:image_track:206 - Processing frame 240/326 (31.24 fps)
+2026-05-12 15:14:52.782 | INFO     | __main__:image_track:206 - Processing frame 260/326 (31.24 fps)
+2026-05-12 15:14:54.817 | INFO     | __main__:image_track:206 - Processing frame 280/326 (31.24 fps)
+2026-05-12 15:14:56.868 | INFO     | __main__:image_track:206 - Processing frame 300/326 (31.25 fps)
+2026-05-12 15:14:58.966 | INFO     | __main__:image_track:206 - Processing frame 320/326 (31.25 fps)
+2026-05-12 15:14:59.577 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-10-DPM.txt
+2026-05-12 15:14:59.580 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-11-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-11-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:15:00.165 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:15:00.167 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:15:00.416 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:15:00.416 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:15:02.963 | INFO     | __main__:image_track:206 - Processing frame 20/449 (31.25 fps)
+2026-05-12 15:15:05.014 | INFO     | __main__:image_track:206 - Processing frame 40/449 (31.25 fps)
+2026-05-12 15:15:07.052 | INFO     | __main__:image_track:206 - Processing frame 60/449 (31.26 fps)
+2026-05-12 15:15:09.081 | INFO     | __main__:image_track:206 - Processing frame 80/449 (31.26 fps)
+2026-05-12 15:15:11.103 | INFO     | __main__:image_track:206 - Processing frame 100/449 (31.26 fps)
+2026-05-12 15:15:13.127 | INFO     | __main__:image_track:206 - Processing frame 120/449 (31.27 fps)
+2026-05-12 15:15:15.158 | INFO     | __main__:image_track:206 - Processing frame 140/449 (31.27 fps)
+2026-05-12 15:15:17.178 | INFO     | __main__:image_track:206 - Processing frame 160/449 (31.27 fps)
+2026-05-12 15:15:19.215 | INFO     | __main__:image_track:206 - Processing frame 180/449 (31.28 fps)
+2026-05-12 15:15:21.247 | INFO     | __main__:image_track:206 - Processing frame 200/449 (31.28 fps)
+2026-05-12 15:15:23.281 | INFO     | __main__:image_track:206 - Processing frame 220/449 (31.28 fps)
+2026-05-12 15:15:25.313 | INFO     | __main__:image_track:206 - Processing frame 240/449 (31.28 fps)
+2026-05-12 15:15:27.342 | INFO     | __main__:image_track:206 - Processing frame 260/449 (31.29 fps)
+2026-05-12 15:15:29.369 | INFO     | __main__:image_track:206 - Processing frame 280/449 (31.29 fps)
+2026-05-12 15:15:31.397 | INFO     | __main__:image_track:206 - Processing frame 300/449 (31.29 fps)
+2026-05-12 15:15:33.431 | INFO     | __main__:image_track:206 - Processing frame 320/449 (31.29 fps)
+2026-05-12 15:15:35.469 | INFO     | __main__:image_track:206 - Processing frame 340/449 (31.30 fps)
+2026-05-12 15:15:37.504 | INFO     | __main__:image_track:206 - Processing frame 360/449 (31.30 fps)
+2026-05-12 15:15:39.536 | INFO     | __main__:image_track:206 - Processing frame 380/449 (31.30 fps)
+2026-05-12 15:15:41.563 | INFO     | __main__:image_track:206 - Processing frame 400/449 (31.30 fps)
+2026-05-12 15:15:43.598 | INFO     | __main__:image_track:206 - Processing frame 420/449 (31.30 fps)
+2026-05-12 15:15:45.623 | INFO     | __main__:image_track:206 - Processing frame 440/449 (31.31 fps)
+2026-05-12 15:15:46.538 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-11-DPM.txt
+2026-05-12 15:15:46.541 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-13-DPM', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-13-DPM/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:15:47.248 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:15:47.250 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:15:47.499 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:15:47.499 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:15:50.098 | INFO     | __main__:image_track:206 - Processing frame 20/374 (31.31 fps)
+2026-05-12 15:15:52.215 | INFO     | __main__:image_track:206 - Processing frame 40/374 (31.31 fps)
+2026-05-12 15:15:54.336 | INFO     | __main__:image_track:206 - Processing frame 60/374 (31.31 fps)
+2026-05-12 15:15:56.433 | INFO     | __main__:image_track:206 - Processing frame 80/374 (31.31 fps)
+2026-05-12 15:15:58.491 | INFO     | __main__:image_track:206 - Processing frame 100/374 (31.31 fps)
+2026-05-12 15:16:00.521 | INFO     | __main__:image_track:206 - Processing frame 120/374 (31.31 fps)
+2026-05-12 15:16:02.559 | INFO     | __main__:image_track:206 - Processing frame 140/374 (31.32 fps)
+2026-05-12 15:16:04.618 | INFO     | __main__:image_track:206 - Processing frame 160/374 (31.32 fps)
+2026-05-12 15:16:06.672 | INFO     | __main__:image_track:206 - Processing frame 180/374 (31.32 fps)
+2026-05-12 15:16:08.728 | INFO     | __main__:image_track:206 - Processing frame 200/374 (31.33 fps)
+2026-05-12 15:16:10.780 | INFO     | __main__:image_track:206 - Processing frame 220/374 (31.33 fps)
+2026-05-12 15:16:12.829 | INFO     | __main__:image_track:206 - Processing frame 240/374 (31.34 fps)
+2026-05-12 15:16:14.877 | INFO     | __main__:image_track:206 - Processing frame 260/374 (31.34 fps)
+2026-05-12 15:16:16.918 | INFO     | __main__:image_track:206 - Processing frame 280/374 (31.34 fps)
+2026-05-12 15:16:18.961 | INFO     | __main__:image_track:206 - Processing frame 300/374 (31.35 fps)
+2026-05-12 15:16:21.004 | INFO     | __main__:image_track:206 - Processing frame 320/374 (31.35 fps)
+2026-05-12 15:16:23.052 | INFO     | __main__:image_track:206 - Processing frame 340/374 (31.36 fps)
+2026-05-12 15:16:25.103 | INFO     | __main__:image_track:206 - Processing frame 360/374 (31.36 fps)
+2026-05-12 15:16:26.538 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-13-DPM.txt
+2026-05-12 15:16:26.541 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-02-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-02-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:16:27.116 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:16:27.117 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:16:27.367 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:16:27.367 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:16:30.115 | INFO     | __main__:image_track:206 - Processing frame 20/299 (31.36 fps)
+2026-05-12 15:16:32.336 | INFO     | __main__:image_track:206 - Processing frame 40/299 (31.35 fps)
+2026-05-12 15:16:34.537 | INFO     | __main__:image_track:206 - Processing frame 60/299 (31.35 fps)
+2026-05-12 15:16:36.740 | INFO     | __main__:image_track:206 - Processing frame 80/299 (31.34 fps)
+2026-05-12 15:16:38.948 | INFO     | __main__:image_track:206 - Processing frame 100/299 (31.34 fps)
+2026-05-12 15:16:41.141 | INFO     | __main__:image_track:206 - Processing frame 120/299 (31.33 fps)
+2026-05-12 15:16:43.344 | INFO     | __main__:image_track:206 - Processing frame 140/299 (31.33 fps)
+2026-05-12 15:16:45.542 | INFO     | __main__:image_track:206 - Processing frame 160/299 (31.33 fps)
+2026-05-12 15:16:47.751 | INFO     | __main__:image_track:206 - Processing frame 180/299 (31.32 fps)
+2026-05-12 15:16:49.968 | INFO     | __main__:image_track:206 - Processing frame 200/299 (31.31 fps)
+2026-05-12 15:16:52.190 | INFO     | __main__:image_track:206 - Processing frame 220/299 (31.31 fps)
+2026-05-12 15:16:54.409 | INFO     | __main__:image_track:206 - Processing frame 240/299 (31.30 fps)
+2026-05-12 15:16:56.619 | INFO     | __main__:image_track:206 - Processing frame 260/299 (31.30 fps)
+2026-05-12 15:16:58.837 | INFO     | __main__:image_track:206 - Processing frame 280/299 (31.29 fps)
+2026-05-12 15:17:00.925 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-02-SDP.txt
+2026-05-12 15:17:00.930 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-04-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-04-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:17:01.628 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:17:01.630 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:17:01.885 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:17:01.885 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:17:04.536 | INFO     | __main__:image_track:206 - Processing frame 20/524 (31.28 fps)
+2026-05-12 15:17:06.700 | INFO     | __main__:image_track:206 - Processing frame 40/524 (31.27 fps)
+2026-05-12 15:17:08.867 | INFO     | __main__:image_track:206 - Processing frame 60/524 (31.27 fps)
+2026-05-12 15:17:11.022 | INFO     | __main__:image_track:206 - Processing frame 80/524 (31.26 fps)
+2026-05-12 15:17:13.186 | INFO     | __main__:image_track:206 - Processing frame 100/524 (31.25 fps)
+2026-05-12 15:17:15.348 | INFO     | __main__:image_track:206 - Processing frame 120/524 (31.25 fps)
+2026-05-12 15:17:17.510 | INFO     | __main__:image_track:206 - Processing frame 140/524 (31.24 fps)
+2026-05-12 15:17:19.672 | INFO     | __main__:image_track:206 - Processing frame 160/524 (31.23 fps)
+2026-05-12 15:17:21.833 | INFO     | __main__:image_track:206 - Processing frame 180/524 (31.23 fps)
+2026-05-12 15:17:23.999 | INFO     | __main__:image_track:206 - Processing frame 200/524 (31.22 fps)
+2026-05-12 15:17:26.154 | INFO     | __main__:image_track:206 - Processing frame 220/524 (31.22 fps)
+2026-05-12 15:17:28.310 | INFO     | __main__:image_track:206 - Processing frame 240/524 (31.21 fps)
+2026-05-12 15:17:30.472 | INFO     | __main__:image_track:206 - Processing frame 260/524 (31.21 fps)
+2026-05-12 15:17:32.629 | INFO     | __main__:image_track:206 - Processing frame 280/524 (31.20 fps)
+2026-05-12 15:17:34.794 | INFO     | __main__:image_track:206 - Processing frame 300/524 (31.19 fps)
+2026-05-12 15:17:36.957 | INFO     | __main__:image_track:206 - Processing frame 320/524 (31.19 fps)
+2026-05-12 15:17:39.129 | INFO     | __main__:image_track:206 - Processing frame 340/524 (31.18 fps)
+2026-05-12 15:17:41.304 | INFO     | __main__:image_track:206 - Processing frame 360/524 (31.17 fps)
+2026-05-12 15:17:43.486 | INFO     | __main__:image_track:206 - Processing frame 380/524 (31.16 fps)
+2026-05-12 15:17:45.670 | INFO     | __main__:image_track:206 - Processing frame 400/524 (31.16 fps)
+2026-05-12 15:17:47.882 | INFO     | __main__:image_track:206 - Processing frame 420/524 (31.15 fps)
+2026-05-12 15:17:50.096 | INFO     | __main__:image_track:206 - Processing frame 440/524 (31.14 fps)
+2026-05-12 15:17:52.311 | INFO     | __main__:image_track:206 - Processing frame 460/524 (31.13 fps)
+2026-05-12 15:17:54.528 | INFO     | __main__:image_track:206 - Processing frame 480/524 (31.13 fps)
+2026-05-12 15:17:56.738 | INFO     | __main__:image_track:206 - Processing frame 500/524 (31.12 fps)
+2026-05-12 15:17:58.991 | INFO     | __main__:image_track:206 - Processing frame 520/524 (31.11 fps)
+2026-05-12 15:17:59.434 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-04-SDP.txt
+2026-05-12 15:17:59.437 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-05-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-05-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:18:00.014 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:18:00.016 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:18:00.275 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:18:00.275 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:18:02.511 | INFO     | __main__:image_track:206 - Processing frame 20/418 (31.11 fps)
+2026-05-12 15:18:04.214 | INFO     | __main__:image_track:206 - Processing frame 40/418 (31.13 fps)
+2026-05-12 15:18:05.944 | INFO     | __main__:image_track:206 - Processing frame 60/418 (31.13 fps)
+2026-05-12 15:18:07.645 | INFO     | __main__:image_track:206 - Processing frame 80/418 (31.14 fps)
+2026-05-12 15:18:09.342 | INFO     | __main__:image_track:206 - Processing frame 100/418 (31.16 fps)
+2026-05-12 15:18:11.062 | INFO     | __main__:image_track:206 - Processing frame 120/418 (31.16 fps)
+2026-05-12 15:18:12.805 | INFO     | __main__:image_track:206 - Processing frame 140/418 (31.17 fps)
+2026-05-12 15:18:14.535 | INFO     | __main__:image_track:206 - Processing frame 160/418 (31.17 fps)
+2026-05-12 15:18:16.249 | INFO     | __main__:image_track:206 - Processing frame 180/418 (31.18 fps)
+2026-05-12 15:18:17.955 | INFO     | __main__:image_track:206 - Processing frame 200/418 (31.19 fps)
+2026-05-12 15:18:19.691 | INFO     | __main__:image_track:206 - Processing frame 220/418 (31.20 fps)
+2026-05-12 15:18:21.424 | INFO     | __main__:image_track:206 - Processing frame 240/418 (31.20 fps)
+2026-05-12 15:18:23.157 | INFO     | __main__:image_track:206 - Processing frame 260/418 (31.21 fps)
+2026-05-12 15:18:24.891 | INFO     | __main__:image_track:206 - Processing frame 280/418 (31.22 fps)
+2026-05-12 15:18:26.625 | INFO     | __main__:image_track:206 - Processing frame 300/418 (31.22 fps)
+2026-05-12 15:18:28.364 | INFO     | __main__:image_track:206 - Processing frame 320/418 (31.23 fps)
+2026-05-12 15:18:30.112 | INFO     | __main__:image_track:206 - Processing frame 340/418 (31.23 fps)
+2026-05-12 15:18:31.847 | INFO     | __main__:image_track:206 - Processing frame 360/418 (31.23 fps)
+2026-05-12 15:18:33.558 | INFO     | __main__:image_track:206 - Processing frame 380/418 (31.24 fps)
+2026-05-12 15:18:35.258 | INFO     | __main__:image_track:206 - Processing frame 400/418 (31.25 fps)
+2026-05-12 15:18:36.840 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-05-SDP.txt
+2026-05-12 15:18:36.843 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-09-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-09-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:18:37.535 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:18:37.536 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:18:37.791 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:18:37.791 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:18:40.377 | INFO     | __main__:image_track:206 - Processing frame 20/262 (31.26 fps)
+2026-05-12 15:18:42.482 | INFO     | __main__:image_track:206 - Processing frame 40/262 (31.26 fps)
+2026-05-12 15:18:44.588 | INFO     | __main__:image_track:206 - Processing frame 60/262 (31.26 fps)
+2026-05-12 15:18:46.692 | INFO     | __main__:image_track:206 - Processing frame 80/262 (31.26 fps)
+2026-05-12 15:18:48.799 | INFO     | __main__:image_track:206 - Processing frame 100/262 (31.27 fps)
+2026-05-12 15:18:50.902 | INFO     | __main__:image_track:206 - Processing frame 120/262 (31.27 fps)
+2026-05-12 15:18:53.006 | INFO     | __main__:image_track:206 - Processing frame 140/262 (31.27 fps)
+2026-05-12 15:18:55.104 | INFO     | __main__:image_track:206 - Processing frame 160/262 (31.27 fps)
+2026-05-12 15:18:57.205 | INFO     | __main__:image_track:206 - Processing frame 180/262 (31.27 fps)
+2026-05-12 15:18:59.306 | INFO     | __main__:image_track:206 - Processing frame 200/262 (31.28 fps)
+2026-05-12 15:19:01.405 | INFO     | __main__:image_track:206 - Processing frame 220/262 (31.28 fps)
+2026-05-12 15:19:03.508 | INFO     | __main__:image_track:206 - Processing frame 240/262 (31.28 fps)
+2026-05-12 15:19:05.605 | INFO     | __main__:image_track:206 - Processing frame 260/262 (31.28 fps)
+2026-05-12 15:19:05.819 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-09-SDP.txt
+2026-05-12 15:19:05.822 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-10-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-10-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:19:06.395 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:19:06.397 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:19:06.653 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:19:06.653 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:19:09.241 | INFO     | __main__:image_track:206 - Processing frame 20/326 (31.28 fps)
+2026-05-12 15:19:11.320 | INFO     | __main__:image_track:206 - Processing frame 40/326 (31.28 fps)
+2026-05-12 15:19:13.399 | INFO     | __main__:image_track:206 - Processing frame 60/326 (31.28 fps)
+2026-05-12 15:19:15.480 | INFO     | __main__:image_track:206 - Processing frame 80/326 (31.28 fps)
+2026-05-12 15:19:17.554 | INFO     | __main__:image_track:206 - Processing frame 100/326 (31.28 fps)
+2026-05-12 15:19:19.640 | INFO     | __main__:image_track:206 - Processing frame 120/326 (31.29 fps)
+2026-05-12 15:19:21.715 | INFO     | __main__:image_track:206 - Processing frame 140/326 (31.29 fps)
+2026-05-12 15:19:23.801 | INFO     | __main__:image_track:206 - Processing frame 160/326 (31.29 fps)
+2026-05-12 15:19:25.883 | INFO     | __main__:image_track:206 - Processing frame 180/326 (31.29 fps)
+2026-05-12 15:19:27.964 | INFO     | __main__:image_track:206 - Processing frame 200/326 (31.29 fps)
+2026-05-12 15:19:30.047 | INFO     | __main__:image_track:206 - Processing frame 220/326 (31.29 fps)
+2026-05-12 15:19:32.128 | INFO     | __main__:image_track:206 - Processing frame 240/326 (31.29 fps)
+2026-05-12 15:19:34.216 | INFO     | __main__:image_track:206 - Processing frame 260/326 (31.29 fps)
+2026-05-12 15:19:36.297 | INFO     | __main__:image_track:206 - Processing frame 280/326 (31.29 fps)
+2026-05-12 15:19:38.382 | INFO     | __main__:image_track:206 - Processing frame 300/326 (31.29 fps)
+2026-05-12 15:19:40.457 | INFO     | __main__:image_track:206 - Processing frame 320/326 (31.29 fps)
+2026-05-12 15:19:41.080 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-10-SDP.txt
+2026-05-12 15:19:41.084 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-11-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-11-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:19:41.765 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:19:41.767 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:19:42.021 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:19:42.021 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:19:44.581 | INFO     | __main__:image_track:206 - Processing frame 20/449 (31.29 fps)
+2026-05-12 15:19:46.647 | INFO     | __main__:image_track:206 - Processing frame 40/449 (31.29 fps)
+2026-05-12 15:19:48.727 | INFO     | __main__:image_track:206 - Processing frame 60/449 (31.30 fps)
+2026-05-12 15:19:50.799 | INFO     | __main__:image_track:206 - Processing frame 80/449 (31.30 fps)
+2026-05-12 15:19:52.873 | INFO     | __main__:image_track:206 - Processing frame 100/449 (31.30 fps)
+2026-05-12 15:19:54.944 | INFO     | __main__:image_track:206 - Processing frame 120/449 (31.30 fps)
+2026-05-12 15:19:57.014 | INFO     | __main__:image_track:206 - Processing frame 140/449 (31.30 fps)
+2026-05-12 15:19:59.086 | INFO     | __main__:image_track:206 - Processing frame 160/449 (31.31 fps)
+2026-05-12 15:20:01.159 | INFO     | __main__:image_track:206 - Processing frame 180/449 (31.31 fps)
+2026-05-12 15:20:03.241 | INFO     | __main__:image_track:206 - Processing frame 200/449 (31.31 fps)
+2026-05-12 15:20:05.322 | INFO     | __main__:image_track:206 - Processing frame 220/449 (31.31 fps)
+2026-05-12 15:20:07.404 | INFO     | __main__:image_track:206 - Processing frame 240/449 (31.31 fps)
+2026-05-12 15:20:09.481 | INFO     | __main__:image_track:206 - Processing frame 260/449 (31.31 fps)
+2026-05-12 15:20:11.546 | INFO     | __main__:image_track:206 - Processing frame 280/449 (31.32 fps)
+2026-05-12 15:20:13.623 | INFO     | __main__:image_track:206 - Processing frame 300/449 (31.32 fps)
+2026-05-12 15:20:15.702 | INFO     | __main__:image_track:206 - Processing frame 320/449 (31.32 fps)
+2026-05-12 15:20:17.788 | INFO     | __main__:image_track:206 - Processing frame 340/449 (31.32 fps)
+2026-05-12 15:20:19.873 | INFO     | __main__:image_track:206 - Processing frame 360/449 (31.32 fps)
+2026-05-12 15:20:21.946 | INFO     | __main__:image_track:206 - Processing frame 380/449 (31.32 fps)
+2026-05-12 15:20:24.021 | INFO     | __main__:image_track:206 - Processing frame 400/449 (31.32 fps)
+2026-05-12 15:20:26.096 | INFO     | __main__:image_track:206 - Processing frame 420/449 (31.32 fps)
+2026-05-12 15:20:28.171 | INFO     | __main__:image_track:206 - Processing frame 440/449 (31.32 fps)
+2026-05-12 15:20:29.108 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-11-SDP.txt
+2026-05-12 15:20:29.111 | INFO     | __main__:main:227 - Args: Namespace(ablation=True, appearance_thresh=0.25, aspect_ratio_thresh=1.6, batch_size=1, benchmark='MOT17', ckpt='./pretrained/bytetrack_ablation.pth.tar', cmc_method='file', conf=None, default_parameters=True, device=device(type='cuda'), exp_file='./yolox/exps/example/mot/yolox_x_ablation.py', experiment_name='yolox_x_ablation', fast_reid_config='fast_reid/configs/MOT17/sbs_S50.yml', fast_reid_weights='pretrained/mot17_sbs_S50.pth', fp16=True, fps=30, fuse=True, match_thresh=0.8, min_box_area=10, mot20=False, name='MOT17-13-SDP', new_track_thresh=0.7, nms=None, path='/home/dgu/minyoung/ByteTrack/datasets/mot/train/MOT17-13-SDP/img1', proximity_thresh=0.5, save_frames=False, split_to_eval='val', track_buffer=30, track_high_thresh=0.6, track_low_thresh=0.1, trt=False, tsize=None, with_reid=False)
+2026-05-12 15:20:29.683 | INFO     | __main__:main:237 - Model Summary: Params: 99.00M, Gflops: 793.21
+2026-05-12 15:20:29.685 | INFO     | __main__:main:244 - loading checkpoint
+2026-05-12 15:20:29.940 | INFO     | __main__:main:249 - loaded checkpoint done.
+2026-05-12 15:20:29.940 | INFO     | __main__:main:252 - 	Fusing model...
+2026-05-12 15:20:32.550 | INFO     | __main__:image_track:206 - Processing frame 20/374 (31.32 fps)
+2026-05-12 15:20:34.672 | INFO     | __main__:image_track:206 - Processing frame 40/374 (31.32 fps)
+2026-05-12 15:20:36.789 | INFO     | __main__:image_track:206 - Processing frame 60/374 (31.32 fps)
+2026-05-12 15:20:38.895 | INFO     | __main__:image_track:206 - Processing frame 80/374 (31.33 fps)
+2026-05-12 15:20:40.975 | INFO     | __main__:image_track:206 - Processing frame 100/374 (31.33 fps)
+2026-05-12 15:20:43.036 | INFO     | __main__:image_track:206 - Processing frame 120/374 (31.33 fps)
+2026-05-12 15:20:45.107 | INFO     | __main__:image_track:206 - Processing frame 140/374 (31.33 fps)
+2026-05-12 15:20:47.193 | INFO     | __main__:image_track:206 - Processing frame 160/374 (31.33 fps)
+2026-05-12 15:20:49.282 | INFO     | __main__:image_track:206 - Processing frame 180/374 (31.34 fps)
+2026-05-12 15:20:51.367 | INFO     | __main__:image_track:206 - Processing frame 200/374 (31.34 fps)
+2026-05-12 15:20:53.456 | INFO     | __main__:image_track:206 - Processing frame 220/374 (31.34 fps)
+2026-05-12 15:20:55.538 | INFO     | __main__:image_track:206 - Processing frame 240/374 (31.34 fps)
+2026-05-12 15:20:57.619 | INFO     | __main__:image_track:206 - Processing frame 260/374 (31.35 fps)
+2026-05-12 15:20:59.698 | INFO     | __main__:image_track:206 - Processing frame 280/374 (31.35 fps)
+2026-05-12 15:21:01.771 | INFO     | __main__:image_track:206 - Processing frame 300/374 (31.35 fps)
+2026-05-12 15:21:03.857 | INFO     | __main__:image_track:206 - Processing frame 320/374 (31.36 fps)
+2026-05-12 15:21:05.945 | INFO     | __main__:image_track:206 - Processing frame 340/374 (31.36 fps)
+2026-05-12 15:21:08.038 | INFO     | __main__:image_track:206 - Processing frame 360/374 (31.36 fps)
+2026-05-12 15:21:09.503 | INFO     | __main__:image_track:212 - save results to ./YOLOX_outputs/yolox_x_ablation/track_results/MOT17-13-SDP.txt
+TOTAL TIME END-to-END (with loading networks and images):  845.5656852722168
+TOTAL TIME (Detector + Tracker): 253.68719363212585, FPS: 31.36145694266723
+TOTAL TIME (Tracker only): 16.248212814331055, FPS: 489.6538524521752
